@@ -41,6 +41,12 @@
 
 ---
 
+## Programs & Activities
+
+- **Selected Participant (Tech Track)** · Youth Digital Citizen Challenge (YDCC) 2026 Online Bootcamp · December 2026
+
+---
+
 ## Core Technical Stack
 
 - **AI / ML & Speech:** `PyTorch`, `Transformers`, `vLLM`, `LightGBM`, `CatBoost`, `scikit-learn`, `WavLM`, `Whisper`, `Wav2Vec2`, `Hybrid RAG (BM25 + Dense + RRF)`

@@ -9,7 +9,7 @@
 **Artificial Intelligence B.S. Student (Cohort K52)** · Can Tho University (CTU), Vietnam  
 **Focus:** Competitive Machine Learning (Speech, RAG, Combinatorial & Quantum Optimization) · Deterministic & Real-Time AI/RTOS Systems · Verification-Driven Engineering
 
-[DTrong Lab (`dtronglab.me`)](https://dtronglab.me) · [Portfolio](https://daohuutrong2404.github.io) · [LinkedIn](https://www.linkedin.com/in/tr%E1%BB%8Dng-h%E1%BB%AFu-00abb8449/) · [Kaggle (`daohuutrong2404`)](https://www.kaggle.com/daohuutrong2404) · [Devpost (`DaoHuuTrong2404`)](https://devpost.com/DaoHuuTrong2404) · [Full Project Catalog](PROJECTS.md) · [Email](mailto:huutrong748@gmail.com)
+[DTrong Lab (`dtronglab.me`)](https://dtronglab.me) · [Portfolio](https://daohuutrong2404.github.io) · [LinkedIn](https://www.linkedin.com/in/tr%E1%BB%8Dng-h%E1%BB%AFu-00abb8449/) · [Kaggle (`daohuutrong2404`)](https://www.kaggle.com/daohuutrong2404) · [Devpost (`DaoHuuTrong2404`)](https://devpost.com/DaoHuuTrong2404) · [Holopin (`@daohuutrong2404`)](https://holopin.io/@daohuutrong2404) · [Full Project Catalog](PROJECTS.md) · [Email](mailto:huutrong748@gmail.com)
 
 ---
 
@@ -52,6 +52,13 @@
 ## Programs & Activities
 
 - **Selected Participant (Tech Track)** · Youth Digital Citizen Challenge (YDCC) 2026 Online Bootcamp · December 2026
+- **Rank `#1` Tied (`12/12` Passes · `12/12` Diagrid Catalyst Runs)** · [Diagrid Advent of Workflow 2026](https://github.com/DaoHuuTrong2404/advent-of-workflow) · December 2026 ([Leaderboard](https://github.com/diagrid-labs/advent-of-workflow-leaderboard) · [Holopin Badge](https://www.holopin.io/userbadge/cmy0agw0a001skx0865pi2sfi))
+
+---
+
+## Verified Badges (Holopin)
+
+[![@daohuutrong2404's Holopin board](https://holopin.me/daohuutrong2404)](https://holopin.io/@daohuutrong2404)
 
 ---
 

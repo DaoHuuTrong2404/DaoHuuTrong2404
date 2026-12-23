@@ -9,7 +9,7 @@
 **Artificial Intelligence B.S. Student (Cohort K52)** · Can Tho University (CTU), Vietnam  
 **Focus:** Competitive Machine Learning (Speech, RAG, Combinatorial & Quantum Optimization) · Deterministic & Real-Time AI/RTOS Systems · Verification-Driven Engineering
 
-[Portfolio](https://daohuutrong2404.github.io) · [LinkedIn](https://www.linkedin.com/in/tr%E1%BB%8Dng-h%E1%BB%AFu-00abb8449/) · [Kaggle (`daohuutrong2404`)](https://www.kaggle.com/daohuutrong2404) · [Devpost (`DaoHuuTrong2404`)](https://devpost.com/DaoHuuTrong2404) · [Full Project Catalog](PROJECTS.md) · [Email](mailto:huutrong748@gmail.com)
+[DTrong Lab (`dtronglab.me`)](https://dtronglab.me) · [Portfolio](https://daohuutrong2404.github.io) · [LinkedIn](https://www.linkedin.com/in/tr%E1%BB%8Dng-h%E1%BB%AFu-00abb8449/) · [Kaggle (`daohuutrong2404`)](https://www.kaggle.com/daohuutrong2404) · [Devpost (`DaoHuuTrong2404`)](https://devpost.com/DaoHuuTrong2404) · [Full Project Catalog](PROJECTS.md) · [Email](mailto:huutrong748@gmail.com)
 
 ---
 
@@ -30,14 +30,22 @@
 
 ## Selected Flagship Systems
 
+### Top 3 Flagships (Active Core Focus)
+
+| # | System | Domain & Stack | Verified Deliverables & Links |
+|---|---|---|---|
+| **1** | **[AgentGate](https://github.com/DaoHuuTrong2404/agentgate-agentic-web)** | Agent Security & Signed Web Actions · `JavaScript`, `Node.js`, `Ed25519` | Ed25519-signed `/.well-known/agent-actions.json`, Agentic Web MVP 0.3 & prompt-injection firewall (`MIT`). [Live Demo](https://daohuutrong2404.github.io/agentgate-agentic-web/) |
+| **2** | **[EdgeMesh Hybrid Copilot](https://github.com/DaoHuuTrong2404/edgemesh-hybrid-ai)** | Privacy-Preserving Hybrid AI · `TypeScript`, `Vite`, `Firebase AI Logic` | Pre-egress PII/Luhn firewall & complexity router pairing local Gemini Nano inference with redacted cloud escalation (`Apache-2.0`). [Live App](https://daohuutrong2404.github.io/edgemesh-hybrid-ai/) · [Devpost](https://devpost.com/software/edgemesh-hybrid-copilot) |
+| **3** | **[QNX-PulseRT](https://github.com/DaoHuuTrong2404/qnx-pulsert-iot-ml)** | Real-Time Embedded RTOS & TinyML · `C++17`, `QNX SDP 8.0`, `Python`, `Node.js` | Zero-heap Q15 fixed-point anomaly detector + Fixed-Point Response-Time Analysis (verified POSIX host sim; native QNX Neutrino IPC path unverified on hardware; `MIT`). [Live UI](https://daohuutrong2404.github.io/qnx-pulsert-iot-ml/) · [Devpost](https://devpost.com/software/qnx-pulsert) |
+
+### Additional Featured Systems
+
 | System | Domain & Stack | Verified Deliverables & Links |
 |---|---|---|
 | **[NecroBOL](https://github.com/DaoHuuTrong2404/necrobol-kiroween)** | Legacy Mainframe VM & Spec Compiler · `Python`, `ES2022`, `.kiro` Specs/Hooks/MCP | Fixed-point COBOL-85 VM (`Decimal` / `BigInt` `10^12`), IBM 029 punch card & EBCDIC/COMP-3 debugger, EARS spec generator (`17/17` tests & `196/196` parity vectors). [Live CRT](https://daohuutrong2404.github.io/necrobol-kiroween/) · [Devpost](https://devpost.com/software/necrobol) |
-| **[QNX-PulseRT](https://github.com/DaoHuuTrong2404/qnx-pulsert-iot-ml)** | Real-Time Embedded RTOS & TinyML · `C++`, `QNX SDP 8.0`, `Python` | Zero-heap Q15 fixed-point anomaly detector over QNX Neutrino synchronous IPC (`MsgSend`/`MsgReceive`) + Fixed-Point Response-Time Analysis. [Live UI](https://daohuutrong2404.github.io/qnx-pulsert-iot-ml/) · [Devpost](https://devpost.com/software/qnx-pulsert) |
-| **[EdgeMesh Hybrid Copilot](https://github.com/DaoHuuTrong2404/edgemesh-hybrid-ai)** | Privacy-Preserving Hybrid AI · `TypeScript`, `Vite`, `Firebase AI Logic` | Pre-egress PII/Luhn firewall & complexity router pairing local Gemini Nano inference with redacted cloud escalation. [Live App](https://daohuutrong2404.github.io/edgemesh-hybrid-ai/) · [Devpost](https://devpost.com/software/edgemesh-hybrid-copilot) |
-| **[GENIE-UrbanPulse & AeroGuard-PAVA](https://github.com/DaoHuuTrong2404/zindi-urbanpulse-aeroguard)** | Municipal Energy RAG & Safety ML · `Python`, `OPEA`, `BM25/RRF`, `ArangoDB` | Apache 2.0 `<=3B` RAG assistant for Rivne municipal retrofits + safety ensemble pipelines; backed by IEEE/UNDP Step 2 dossier. |
+| **[UrbanPulse-3B](https://github.com/DaoHuuTrong2404/urbanpulse-3b-genai-for-good-r14-1)** | Municipal Energy Advisory RAG · `Python`, `Qwen2.5-1.5B` (`<=3B`), `BM25/RRF` | `UrbanPulse-3B v4.4.1-r14.1` (`Apache-2.0`) for IEEE × UNDP GenAI for Good Challenge: Cities Edition (Zindi Submission `94iFzufZ`); hybrid BM25 + semantic RRF, deterministic payback calculators & citation abstention. |
 | **[Wild Features Speech Literacy](https://github.com/DaoHuuTrong2404/wild-features-speech-literacy)** | Acoustic Modeling & Speech Fluency · `Python`, `PyTorch`, `WavLM`, `Whisper` | Deconfounded feature extraction across speaker groups, leak-free OOF calibration & parity-checked ensembling. |
-| **[ContextGraph Guard](https://github.com/DaoHuuTrong2404/contextgraph-guard) & [AgentGate](https://github.com/DaoHuuTrong2404/agentgate-agentic-web)** | Developer Tooling & Agent Security · `TypeScript`, `JavaScript`, `Ed25519` | Atlassian Rovo/Forge PR blast-radius analyzer & Ed25519-signed `/.well-known/agent-actions.json` prompt-injection firewall. |
+| **[ContextGraph Guard](https://github.com/DaoHuuTrong2404/contextgraph-guard)** | Developer Tooling & PR Risk Analysis · `TypeScript`, `Atlassian Rovo/Forge` | Teamwork Graph PR blast-radius analyzer built for Atlassian Codegeist 2026 (`MIT`). |
 
 ---
 

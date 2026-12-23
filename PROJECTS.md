@@ -21,7 +21,7 @@ This catalog organizes all public repositories under `DaoHuuTrong2404` into clea
 
 | Repository | Stack | Scope & Context |
 | --- | --- | --- |
-| [zindi-urbanpulse-aeroguard](https://github.com/DaoHuuTrong2404/zindi-urbanpulse-aeroguard) | Python, RAG | `GENIE-UrbanPulse` (`<=3B` municipal energy advisory RAG, Zindi × IEEE × UNDP GenAI for Good `#15`) & `AeroGuard-PAVA` (`AMD Physical AI Safety` `#51`). |
+| [urbanpulse-3b-genai-for-good-r14-1](https://github.com/DaoHuuTrong2404/urbanpulse-3b-genai-for-good-r14-1) | Python, RAG | `UrbanPulse-3B` (`Qwen2.5-1.5B` `<=3B` municipal energy advisory RAG, Zindi × IEEE × UNDP GenAI for Good `#15`, `Apache-2.0`). |
 | [wild-features-speech-literacy](https://github.com/DaoHuuTrong2404/wild-features-speech-literacy) | Python, PyTorch | Deconfounded speech fluency feature extraction (`WavLM`, `Whisper`, `Wav2Vec2`) for DrivenData MIT (`#6` live `R14=0.4052`). |
 | [name-that-llm-stylometry](https://github.com/DaoHuuTrong2404/name-that-llm-stylometry) | Python, Notebook | Prompt-debiased stylometry, Dirichlet ODIR calibration & balanced-accuracy optimizer (`Kaggle V7 0.671`). |
 | [gemma4-graphfix-swe-agent](https://github.com/DaoHuuTrong2404/gemma4-graphfix-swe-agent) | Python, Notebook | AST fault localization, context slicing & self-refining SWE agent for Google Gemma 4 Competition. |
@@ -34,12 +34,12 @@ This catalog organizes all public repositories under `DaoHuuTrong2404` into clea
 
 | Repository | Stack | Scope & Context |
 | --- | --- | --- |
+| [dtronglab.me](https://github.com/DaoHuuTrong2404/dtronglab.me) | HTML, CSS | DTrong Lab static site — independent applied AI & deterministic systems lab ([dtronglab.me](https://dtronglab.me), `MIT`). |
 | [daohuutrong2404.github.io](https://github.com/DaoHuuTrong2404/daohuutrong2404.github.io) | HTML | Interactive portfolio website ([daohuutrong2404.github.io](https://daohuutrong2404.github.io)). |
 | [ai-agent-skills](https://github.com/DaoHuuTrong2404/ai-agent-skills) | JavaScript, Markdown | Curated `SKILL.md` skills & 1-command installer for Claude Code, Antigravity, Cursor & Codex. |
 | [rea-video](https://github.com/DaoHuuTrong2404/rea-video) | Python | Video shot-level forensics CLI and agent skill. |
 | [antigravity-live-theme](https://github.com/DaoHuuTrong2404/antigravity-live-theme) | JavaScript | 60fps animated IDE/Manager theme engine & Windows installer. |
 | [stickman-story-studio](https://github.com/DaoHuuTrong2404/stickman-story-studio) | JavaScript | 1080p 2D stickman animation web studio. |
-| [cloud-runner](https://github.com/DaoHuuTrong2404/cloud-runner) | Python | Autonomous cloud runner & worker configuration helpers. |
 | [ctu-public-activity-reader](https://github.com/DaoHuuTrong2404/ctu-public-activity-reader) | JavaScript | Node.js reader for public CTU activity feeds (no login or form submissions). |
 | [prism-daily](https://github.com/DaoHuuTrong2404/prism-daily) | TypeScript | Early Devvit laser/prism optics puzzle prototype. |
 | [tranh-co-dong-2026](https://github.com/DaoHuuTrong2404/tranh-co-dong-2026) | Print Assets | 300 DPI anti-drug awareness poster series deliverables. |

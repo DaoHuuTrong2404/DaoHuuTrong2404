@@ -49,14 +49,17 @@
 
 ---
 
-## Programs & Activities
+## Certifications & Programs
 
+- **Gemini Certified University Student** (`97%` Exam Score · Valid `Dec 2026 – Dec 2029`) · Google for Education ([Verify Credential](https://edu.google.accredible.com/078a36e0-3588-4191-bff0-f8d76cb6e2ab) · ID `078a36e0-3588-4191-bff0-f8d76cb6e2ab`)
 - **Selected Participant (Tech Track)** · Youth Digital Citizen Challenge (YDCC) 2026 Online Bootcamp · December 2026
 - **Rank `#1` Tied (`12/12` Passes · `12/12` Diagrid Catalyst Runs)** · [Diagrid Advent of Workflow 2026](https://github.com/DaoHuuTrong2404/advent-of-workflow) · December 2026 ([Leaderboard](https://github.com/diagrid-labs/advent-of-workflow-leaderboard) · [Holopin Badge](https://www.holopin.io/userbadge/cmy0agw0a001skx0865pi2sfi))
 
 ---
 
-## Verified Badges (Holopin)
+## Verified Badges (Google & Holopin)
+
+[![Gemini Certified University Student](https://img.shields.io/badge/Google_for_Education-Gemini_Certified_University_Student-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://edu.google.accredible.com/078a36e0-3588-4191-bff0-f8d76cb6e2ab)
 
 [![@daohuutrong2404's Holopin board](https://holopin.me/daohuutrong2404)](https://holopin.io/@daohuutrong2404)
 
